@@ -1,0 +1,18 @@
+{
+  "agy-theme-sync": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "./bin/agy-theme.exe hook session-start",
+        "timeout": 5
+      }
+    ],
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "./bin/agy-theme.exe hook pre-invocation",
+        "timeout": 15
+      }
+    ]
+  }
+}

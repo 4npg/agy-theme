@@ -1,0 +1,14 @@
+{
+  "name": "agy-theme",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "repository": "https://github.com/4npg/agy-theme",
+  "homepage": "https://github.com/4npg/agy-theme#readme",
+  "description": "Pure Go 100% engine for 53 live animated ASCII themes and Waybar pills statusline plugin for Antigravity CLI",
+  "scripts": {
+    "build": "go build -trimpath -ldflags=\"-s -w\" -o bin/agy-theme.exe ./cmd/agy-theme",
+    "test": "go test ./... && node --test tests/plugin-validate.test.mjs",
+    "validate": "agy plugin validate . --strict"
+  }
+}

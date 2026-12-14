@@ -1,0 +1,25 @@
+{
+  "name": "agy-theme",
+  "displayName": "AGY Theme — Live ASCII Wallpapers",
+  "version": "1.0.0",
+  "author": "4npg",
+  "homepage": "https://github.com/4npg/agy-theme#readme",
+  "repository": "https://github.com/4npg/agy-theme",
+  "description": "Pure Go 100% engine with zero-token PreInvocation execution for 53 unified procedural ASCII scenes: syncs Windows Terminal animated/static GIF wallpapers and AGY color schemes with Antigravity CLI statusline, Waybar pills, and title.",
+  "logo": "assets/logo.svg",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "ascii",
+    "statusline",
+    "rice",
+    "hyprland",
+    "nvim",
+    "wallpaper"
+  ],
+  "suggestedPrompts": [
+    "/agy-theme:theme list",
+    "/agy-theme:theme jelly",
+    "/agy-theme:theme prewarm"
+  ]
+}
